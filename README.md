@@ -4,7 +4,7 @@ A guessing game about the UT Dallas campus. You see a photo taken somewhere on c
 
 In summer 2026, 20 incoming freshmen used it to learn their way around campus.
 
-![A round of UTD GeoGuesser: a campus photo on the left, the campus map on the right with the guess and the real spot joined by a line, 329 feet apart, worth 3,913 points](images/round.webp)
+![A round of UTD GeoGuesser: a photo of the Plinth on the left, the campus map on the right with the guess and the real spot joined by a line, 220 feet apart, worth 4,108 points](images/round.webp)
 
 ## How it works
 
@@ -21,6 +21,8 @@ A team project with classmates. I made the most commits and built the backend:
 - Pages that only signed-in players can open
 - Saving scores and the real leaderboard
 - The campus locations with correct coordinates, and choosing rounds by difficulty
+
+Later I also redesigned the game screen in the picture: round progress, a big points result, how far off you were, and the place named once you guess.
 
 ## Built with
 
